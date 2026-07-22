@@ -1,0 +1,28 @@
+h1{
+    font-size: 40px;
+    border: 20px solid rgb(255, 0, 212);
+     border-radius: 50px;
+    font-style: italic;
+
+   /* padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 20px; */
+
+
+    /* padding: 50px; */
+
+    padding: 50px 100px 150px 200px;  /*clockwise */
+
+    padding : 50px 100px;    /* x-axis and y-axis*/
+    width: fit-content;
+    color: aliceblue;
+  
+    background-color: rgb(234, 136, 224);
+
+    margin-top: 250px;
+   margin-left: 500px; 
+    
+
+}
+
